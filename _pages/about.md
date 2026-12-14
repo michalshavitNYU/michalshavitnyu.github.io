@@ -15,7 +15,7 @@ redirect_from:
 
 
 
-I am a postdoctoral fellow with the [Simons Collaboration on Wave Turbulence](https://wave-turbulence.org/), hosted by Jalal Shatah at the Courant Institute of Mathematical Sciences, New York University. Before that I was a Courant Instructor at the Courant Institute.
+I am a postdoctoral fellow with the [Simons Collaboration on Wave Turbulence](https://www.simonsfoundation.org/collaborations/wave-turbulence/), hosted by Jalal Shatah at the Courant Institute of Mathematical Sciences, New York University. Before that I was a Courant Instructor at the Courant Institute.
 
 I study turbulence and nonlinear waves, with a particular focus on ocean waves: surface gravity waves at the free surface and internal inertia–gravity waves in the interior. I combine analysis, kinetic theory, scientific machine learning, numerical computation, rigorous computer-assisted proofs, and formal verification in Lean.
 
